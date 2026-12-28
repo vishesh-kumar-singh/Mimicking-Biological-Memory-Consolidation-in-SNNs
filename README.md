@@ -1,5 +1,8 @@
 # Mimicking Biological Memory Consolidation in Spiking Neural Networks
 
+Published in **Neurocomputing** (2026): [doi:10.1016/j.neucom.2026.136126](https://doi.org/10.1016/j.neucom.2026.136126).
+The [accepted manuscript (PDF)](https://vishesh-kumar-singh.github.io/classic/blogs/images/snn_memory/MIMICKING-BIOLOGICAL_MEMORY_CONSOLIDATION_IN_SNNS.pdf) is freely available under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.
+
 A research project exploring **Spiking Neural Networks (SNNs)** with a focus on **Long-Term Potentiation (LTP)** and **Long-Term Depression (LTD)** mechanisms. This work introduces the **P-Factor**—a biologically grounded utility metric that identifies predictive engrams to mitigate **catastrophic forgetting** in continual learning.
 
 ## Overview
@@ -124,9 +127,27 @@ To prevent catastrophic forgetting:
 2. **Gradient Isolation**: These expert neurons have their backward gradients masked during Task B.
 3. **Novice Reset**: The remaining (plastic) neurons are reset and assigned to learn the new incoming spatial manifold.
 
+
+## Citation
+
+If you found this work useful, please cite as:
+
+```bibtex
+@article{KUMARSINGH2026136126,
+  title   = {Mimicking biological memory consolidation in spiking neural networks},
+  journal = {Neurocomputing},
+  pages   = {136126},
+  year    = {2026},
+  issn    = {0925-2312},
+  doi     = {10.1016/j.neucom.2026.136126},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0925231226035241},
+  author  = {Vishesh {Kumar Singh}}
+}
+```
+
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This codebase is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
